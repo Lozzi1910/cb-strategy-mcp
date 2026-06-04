@@ -1,0 +1,28 @@
+[project]
+name = "cb-strategy-mcp"
+version = "0.1.0"
+description = "可转债高级策略 MCP Server — 双低/三低/强赎/下修/YTM 策略引擎"
+requires-python = ">=3.10"
+dependencies = [
+    "akshare>=1.16.0",
+    "mcp>=1.0.0",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+]
+
+[project.license]
+text = "MIT"
+
+[project.urls]
+"Homepage" = "https://github.com/Lozzi1910/cb-strategy-mcp"
+"Source" = "https://github.com/Lozzi1910/cb-strategy-mcp"
+
+[project.scripts]
+cb-strategy-mcp = "cb_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["cb_mcp"]
